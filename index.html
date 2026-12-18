@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Moved</title>
+<script>
+  // Narwhal's docs moved from athrael-soju.github.io/Narwhal to docs.narwhal-inference.com.
+  (function () {
+    var l = window.location;
+    var m = l.pathname.match(/^\/Narwhal(\/.*)?$/i);
+    var target = m
+      ? "https://docs.narwhal-inference.com" + (m[1] || "/") + l.search + l.hash
+      : "https://github.com/athrael-soju";
+    l.replace(target);
+  })();
+</script>
+</head>
+<body>
+<p>Narwhal's documentation is now at <a href="https://docs.narwhal-inference.com/">docs.narwhal-inference.com</a>.</p>
+</body>
+</html>
